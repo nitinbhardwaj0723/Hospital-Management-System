@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏥 Hospital Management System</h1>
+
+<div class="container">
+
+    <h2>Patient Registration</h2>
+    <input type="text" id="name" placeholder="Patient Name">
+    <input type="number" id="age" placeholder="Age">
+    <input type="text" id="disease" placeholder="Disease">
+    <button onclick="addPatient()">Add Patient</button>
+
+    <h2>Patients List</h2>
+    <ul id="patientList"></ul>
+
+    <h2>Appointment Booking</h2>
+    <input type="text" id="patientName" placeholder="Patient Name">
+
+    <!-- ✅ NEW: Doctor Select -->
+    <select id="doctor">
+        <option value="">Select Doctor</option>
+        <option>Dr. Sharma</option>
+        <option>Dr. Verma</option>
+        <option>Dr. Khan</option>
+    </select>
+
+    <input type="date" id="date">
+    <button onclick="bookAppointment()">Book Appointment</button>
+
+    <h2>Appointments</h2>
+    <ul id="appointmentList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
