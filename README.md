@@ -1,2 +1,14 @@
-# Hospital-Management-System
-Hospital Management System is a simple web-based application to manage patient records and appointments with doctor selection, built using HTML, CSS, and JavaScript.
+# 🏥 Hospital Management System
+
+A simple Hospital Management System built using HTML, CSS, and JavaScript.  
+This project helps manage patient records and book appointments with doctors.
+
+---
+
+## 🚀 Features
+
+- ➕ Patient Registration  
+- 📋 Patient List Display  
+- 📅 Appointment Booking  
+- 👨‍⚕️ Doctor Selection  
+- 🗓 Appointment List View  
